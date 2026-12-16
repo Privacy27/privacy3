@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+
+    <section class="screen" id="tela-cadastro">
+      <h1 class="logo">Privacy</h1>
+      <p class="subtitle">Criar uma conta nova</p>
+
+      <div class="card">
+        <form id="form-cadastro">
+          <label>Nome completo
+            <input name="nome" placeholder="Seu nome" autocomplete="name" required />
+          </label>
+          <label>CPF
+            <input name="cpf" placeholder="000.000.000-00" inputmode="numeric" maxlength="14" required />
+          </label>
+          <label>Gmail
+            <input name="gmail" type="email" placeholder="seuemail@gmail.com" autocomplete="email" required />
+          </label>
+          <label>Número de celular
+            <input name="celular" type="tel" placeholder="(00) 00000-0000" inputmode="numeric" maxlength="16" required />
+          </label>
+          <label>Senha
+            <input name="senha" type="password" placeholder="Mínimo 6 caracteres" autocomplete="new-password" minlength="6" required />
+          </label>
+          <button type="submit">Criar conta</button>
+        </form>
+      </div>
+
+      <p class="troca">Já tem conta? <a href="#" data-ir="tela-login">Entrar</a></p>
+    </section>
+
+    <section class="screen" id="tela-login" hidden>
+      <h1 class="logo">Privacy</h1>
+      <p class="subtitle">Entre na sua conta</p>
+
+      <div class="card">
+        <form id="form-login">
+          <label>CPF
+            <input name="cpf" placeholder="000.000.000-00" inputmode="numeric" maxlength="14" required />
+          </label>
+          <label>Senha
+            <input name="senha" type="password" placeholder="Sua senha" autocomplete="current-password" required />
+          </label>
+          <button type="submit">Entrar</button>
+        </form>
+      </div>
+
+      <p class="troca">Não tem conta? <a href="#" data-ir="tela-cadastro">Criar conta</a></p>
+    </section>
+
+    <section class="screen" id="tela-notas" hidden>
+      <h1 class="logo">Privacy</h1>
+      <p class="subtitle">Suas anotações</p>
+
+      <div class="card">
+        <form id="form">
+          <label>Nova anotação
+            <textarea id="conteudo" placeholder="Escreva uma anotação…" required></textarea>
+          </label>
+          <button type="submit">Salvar anotação</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <ul id="notes-list"></ul>
+      </div>
+
+      <p class="troca"><a href="#" id="sair">Sair da conta</a></p>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
